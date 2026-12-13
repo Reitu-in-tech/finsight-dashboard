@@ -1,0 +1,102 @@
+export const CATEGORIES = [
+  { name: 'Housing & Rent', color: '#6366f1' },
+  { name: 'Food & Dining', color: '#f59e0b' },
+  { name: 'Transport & Fuel', color: '#10b981' },
+  { name: 'Utilities & Data', color: '#3b82f6' },
+  { name: 'Entertainment', color: '#ec4899' },
+  { name: 'Shopping', color: '#8b5cf6' },
+  { name: 'Salary & Freelance', color: '#14b8a6' },
+];
+
+export const INITIAL_TRANSACTIONS = [
+  {
+    id: 'tx-1',
+    title: 'Frontend Dev Retainer',
+    category: 'Salary & Freelance',
+    amount: 24500,
+    type: 'income',
+    date: '2026-12-01',
+    status: 'Completed',
+  },
+  {
+    id: 'tx-2',
+    title: 'Apartment Lease',
+    category: 'Housing & Rent',
+    amount: 6800,
+    type: 'expense',
+    date: '2026-12-02',
+    status: 'Completed',
+  },
+  {
+    id: 'tx-3',
+    title: 'Woolworths Food Run',
+    category: 'Food & Dining',
+    amount: 1450,
+    type: 'expense',
+    date: '2026-12-04',
+    status: 'Completed',
+  },
+  {
+    id: 'tx-4',
+    title: 'Fibre Internet & Cloud Hosting',
+    category: 'Utilities & Data',
+    amount: 1120,
+    type: 'expense',
+    date: '2026-12-05',
+    status: 'Completed',
+  },
+  {
+    id: 'tx-5',
+    title: 'UI Audit Side Project',
+    category: 'Salary & Freelance',
+    amount: 4200,
+    type: 'income',
+    date: '2026-12-07',
+    status: 'Completed',
+  },
+  {
+    id: 'tx-6',
+    title: 'Engen Fuel Refill',
+    category: 'Transport & Fuel',
+    amount: 950,
+    type: 'expense',
+    date: '2026-12-09',
+    status: 'Completed',
+  },
+  {
+    id: 'tx-7',
+    title: 'Mechanical Keyboard Switches',
+    category: 'Shopping',
+    amount: 1300,
+    type: 'expense',
+    date: '2026-12-10',
+    status: 'Completed',
+  },
+  {
+    id: 'tx-8',
+    title: 'Dinner & Coffee Meetup',
+    category: 'Food & Dining',
+    amount: 480,
+    type: 'expense',
+    date: '2026-12-12',
+    status: 'Completed',
+  },
+];
+
+export const INITIAL_BUDGETS = [
+  { category: 'Housing & Rent', limit: 7000 },
+  { category: 'Food & Dining', limit: 3000 },
+  { category: 'Transport & Fuel', limit: 2000 },
+  { category: 'Utilities & Data', limit: 1500 },
+  { category: 'Shopping', limit: 2000 },
+  { category: 'Entertainment', limit: 1200 },
+];
+
+export const MONTHLY_CASHFLOW = [
+  { month: 'Jul', income: 22000, expenses: 14200 },
+  { month: 'Aug', income: 24500, expenses: 15800 },
+  { month: 'Sep', income: 23000, expenses: 13900 },
+  { month: 'Oct', income: 26800, expenses: 16400 },
+  { month: 'Nov', income: 25400, expenses: 15100 },
+  { month: 'Dec', income: 28700, expenses: 12100 },
+];
